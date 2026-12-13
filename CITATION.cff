@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original source of the optical parameters when using these data."
+type: software
+title: "Timing Photon Detection to Reveal Hidden Dissipation: Code and Numerical Data"
+authors:
+  - family-names: Lu
+    given-names: Yanhong
+repository-code: "https://github.com/Heinrichx26/photon-timing"
+license: MIT
